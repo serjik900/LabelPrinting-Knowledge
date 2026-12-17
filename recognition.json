@@ -1,20 +1,20 @@
 {
   "decisions": {
-    "ffd7d9da9f35de8b05e7294c271a70365f575ed25715528066c7a17cdfafad7e": {
-      "identity": "[\"Rule\",\"vendor:transchicago truck group\"]",
-      "versions": [
-        "03720f0065985d4a81ffc369df91552ff6405db99720ec9d37f2f8a269a0eca9",
-        "115143707f6269bd134b622a8b2d41127b80a0befba4bf70175d971fbcc966e9"
-      ],
-      "selected": "115143707f6269bd134b622a8b2d41127b80a0befba4bf70175d971fbcc966e9"
-    },
     "31a2e340064da7f6e2c12ea8e53ff457393608ec097e78470527cdcd811c0afe": {
       "identity": "[\"Rule\",\"vendor:cit trucks\"]",
+      "selected": "a8d5c67341d93f9d81a9d3d36e06455f711f95fc2148cc6cafa229cb9792ab6f",
       "versions": [
         "0cf0af045b174e6e0cbb62349b5ee522ff8c2033ef021f1fe687ce09ae49234f",
         "a8d5c67341d93f9d81a9d3d36e06455f711f95fc2148cc6cafa229cb9792ab6f"
-      ],
-      "selected": "a8d5c67341d93f9d81a9d3d36e06455f711f95fc2148cc6cafa229cb9792ab6f"
+      ]
+    },
+    "ffd7d9da9f35de8b05e7294c271a70365f575ed25715528066c7a17cdfafad7e": {
+      "identity": "[\"Rule\",\"vendor:transchicago truck group\"]",
+      "selected": "115143707f6269bd134b622a8b2d41127b80a0befba4bf70175d971fbcc966e9",
+      "versions": [
+        "03720f0065985d4a81ffc369df91552ff6405db99720ec9d37f2f8a269a0eca9",
+        "115143707f6269bd134b622a8b2d41127b80a0befba4bf70175d971fbcc966e9"
+      ]
     }
   },
   "format": "INVOICE-LABELS-KNOWLEDGE-1",
@@ -22,8 +22,136 @@
     {
       "active": 1,
       "brand": "",
+      "description": "ALTERNATOR 40SI 12V 240A",
+      "part": "8600338",
+      "protractor_part": "",
+      "vendor": "Action Truck Parts"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "Econoride Shock Absorber",
+      "part": "565.ER3383",
+      "protractor_part": "",
+      "vendor": "CIT Trucks"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "ABSORBER-SHOCK OE",
+      "part": "C71-1015",
+      "protractor_part": "",
+      "vendor": "CIT Trucks"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "CAMSHAFT REPAIR",
+      "part": "1102005",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "SAFETY VALVE",
+      "part": "21816920",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "BRAKE CHAMBER",
+      "part": "21897412",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "HOSE",
+      "part": "22168912",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
       "description": "OIL FILTER",
       "part": "23151592",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "LEVEL VALVE",
+      "part": "23270961",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "Volvo",
+      "description": "OIL PAN",
+      "part": "23520410",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "EXPANSION TANK",
+      "part": "23915461",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "EXHAUST BRAKE",
+      "part": "23945531",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "MANIFOLD",
+      "part": "24112715",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "AUTOMANN",
+      "description": "Pressurized Coolant Reservoir with Sensor for Mack / Volvo",
+      "part": "575.1082",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "COOLANT RESERVOI",
+      "part": "5751082",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "ASSEMBLY TOOL",
+      "part": "88800564",
+      "protractor_part": "",
+      "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "MACK",
+      "description": "RETAINER",
+      "part": "88800569",
       "protractor_part": "",
       "vendor": "Coffman Truck Sales"
     },
@@ -50,9 +178,361 @@
       "part": "FG-LF667",
       "protractor_part": "",
       "vendor": "Coffman Truck Sales"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "NOx Sensor POST OEM Volvo VNL 2018+",
+      "part": "22303384",
+      "protractor_part": "",
+      "vendor": "COFFMAN TRUCK SALES, INC."
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "MODEL 15 LICENSE PLATE LITE KIT GRAY (EA)",
+      "part": "15011",
+      "protractor_part": "",
+      "vendor": "FleetPride"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "24ML BLUE MEDIUM STRENGTH BOLTLOCKER (EA)",
+      "part": "49442",
+      "protractor_part": "",
+      "vendor": "FleetPride"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "24ML RED HIGH STRENGTH BOLTLOCKER (EA)",
+      "part": "49452",
+      "protractor_part": "",
+      "vendor": "FleetPride"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "REINZOSIL TUBE 70ML (EA)",
+      "part": "70-31414-10",
+      "protractor_part": "",
+      "vendor": "FleetPride"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "OTR HEAVY HAUL PRO 23K RELINED SHOE KIT (KT)",
+      "part": "OTR4726E2",
+      "protractor_part": "",
+      "vendor": "FleetPride"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "OTR HT CTRL VLV LINKAGE LIKE(SRK503) (EA)",
+      "part": "OTR503KIT",
+      "protractor_part": "",
+      "vendor": "FleetPride"
+    },
+    {
+      "active": 1,
+      "brand": "Hendrickson",
+      "description": "PRESSURE PROTECTION VALVE (EA)",
+      "part": "VS-38941",
+      "protractor_part": "",
+      "vendor": "FleetPride"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "OTR HEAVY HAUL PRO 23K RELINED SHOE KIT (KT)",
+      "part": "XK-OTR4726E2-RED",
+      "protractor_part": "",
+      "vendor": "FleetPride"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "DOCK BUMPER 2X3X12\"",
+      "part": "50407007",
+      "protractor_part": "",
+      "vendor": "ILoca Services"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "FONTAINE 38 BRAKE HOSE/BULKHEA",
+      "part": "50866014",
+      "protractor_part": "",
+      "vendor": "ILoca Services"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "LIGHT, STT, 4 IN, RED, SUPERN",
+      "part": "53252",
+      "protractor_part": "",
+      "vendor": "ILoca Services"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "LIGHT, STT, 4 IN, RED, SUPERN",
+      "part": "S53252",
+      "protractor_part": "",
+      "vendor": "ILoca Services"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "WHEEL SEAL",
+      "part": "AXLE SEAL 004",
+      "protractor_part": "",
+      "vendor": "Jim Hawk Truck Trailers"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "HYD CYL 3\" X 8\" - 18.25\" RET LENGTH 1/2\" NPT PORTS",
+      "part": "HYDR CYLI 003.1",
+      "protractor_part": "",
+      "vendor": "Jim Hawk Truck Trailers"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "70/80/90 HYD GN SUPPORT ARM ASSY",
+      "part": "SB0354",
+      "protractor_part": "",
+      "vendor": "Jim Hawk Truck Trailers"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "Fan Clutch-CORE",
+      "part": "HOR79A9586-CI:I61",
+      "protractor_part": "",
+      "vendor": "Rush Truck Centers"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "FAN CLUTCH",
+      "part": "HOR79A9586:I61",
+      "protractor_part": "",
+      "vendor": "Rush Truck Centers"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "COOLER-XMSN,AIR TO OIL DT12",
+      "part": "07-25222-000",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "Mobil",
+      "description": "ATF, MOBIL ATF D/M - 1 QT BOT (6/CS)",
+      "part": "106B/MBL 123130",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "BUSHING-SPRING,RR SUSP,HD",
+      "part": "16-22080-000",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "SCREW,SCKTHD 12PT,GRD 8,PLAIN",
+      "part": "23-12891-175",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "CONNECTOR-Y,PTC,.25MPT,.38NT,.38NT",
+      "part": "23-14400-000",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "BUMPER-AERO,CLSD,MIC",
+      "part": "A21-29666-000",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "KIT, HP FUEL INJ LINE, SEAL, CYL 1,2,3",
+      "part": "A4700781810",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "VALVE, PARK BRAKE,MV3,2V,P3 *D",
+      "part": "BW 802804",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "NYLON COMPOSITE,HD, OIL FILL, HUB CAP",
+      "part": "CHR 1612C40",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "LIGHT-STOP/TURN/TAIL,LED,FL *D",
+      "part": "TL  44204RB",
+      "protractor_part": "",
+      "vendor": "TransChicago Truck Group"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "ISOLATOR-AIR CLEANER,FRONT",
+      "part": "03-35804-000",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "ISOLATOR AIR CLEANER RR P3",
+      "part": "03-36187-000",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "ISOLATOR-CAB,FRONT,",
+      "part": "18-68767-000",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "GABRIEL",
+      "description": "GABRIEL SHOCK",
+      "part": "85061",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "HOSE ASSY-WIREBRAID,10,HITEMP",
+      "part": "901F/A12-23236-014",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "GABRIEL",
+      "description": "GABRIEL SHOCK",
+      "part": "901F/GBL 85061",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "IABS 2M",
+      "part": "901F/WAB 400 500 420 0",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "CAM-BRACKET KIT",
+      "part": "BW K126580K",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "Bendix",
+      "description": "TRAILER CONTROL VALVE",
+      "part": "BW K206897",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "IABS 2M",
+      "part": "WAB 400 500 420 0",
+      "protractor_part": "",
+      "vendor": "Truck Country"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "HEADLAMP CASCADIA 2018+ LED",
+      "part": "FLTZP01-02-008BL",
+      "protractor_part": "",
+      "vendor": "Truck Zone Parts"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "2025+ CASCADIA BUMPER ASSEMBLY",
+      "part": "FR-181B",
+      "protractor_part": "",
+      "vendor": "Truck Zone Parts"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "NEW CASCADIA BUMPER PAINTED W/O FOG LAMP HOLE, BLACK STRIPE",
+      "part": "FR-101D",
+      "protractor_part": "",
+      "vendor": "Truck Zone Parts, Inc"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "2025+ CASCADIA BUMPER ASSEMBLY",
+      "part": "FR-181B",
+      "protractor_part": "",
+      "vendor": "Truck Zone Parts, Inc"
+    },
+    {
+      "active": 1,
+      "brand": "",
+      "description": "VOLVO VNL LED HEADLIGHT 23680018",
+      "part": "V-096B L",
+      "protractor_part": "",
+      "vendor": "Truck Zone Parts, Inc"
     }
   ],
   "rules": {
+    "core:fleetpride\u001fC4726E2-PR": {
+      "part": "C4726E2-PR",
+      "vendor": "fleetpride"
+    },
+    "core:rush truck centers\u001fHOR79A9586-C1:I61": {
+      "part": "HOR79A9586-C1:I61",
+      "vendor": "rush truck centers"
+    },
     "vendor:1st Ayd": {
       "_custom": true,
       "aliases": [
@@ -73,14 +553,14 @@
       "notes": "Supplier is a separate column, not part number. Credit invoices require review."
     },
     "vendor:CIT Trucks": {
-      "name": "CIT Trucks",
+      "_custom": true,
       "aliases": [
         "CIT TRUCKS"
       ],
-      "notes": "Dealer item table. Include each charged physical part with positive extended amount and explicit positive integer invoiced Quantity. Exclude only the individual backordered/unshipped rows and coupons/discounts, keeping other billed merchandise for review. Item Backordered - Inter-Branch belongs only to its immediately preceding zero-dollar row, even if its printed Quantity is positive. A separate charged row for the same identifier remains included with its own quantity. Never add the backorder quantity to the charged quantity. A backorder or coupon does not reject the whole invoice. Read quantity from the invoice, never price or totals. Preserve exact identifiers and descriptions. All retained rows require human review before printing. Retain explicitly backordered physical parts in the separate backorders array, with exact identifier, description, original backordered quantity and short printed evidence. Display these records as Back order, never as printable merchandise. Coupons and discounts are not backorders.",
-      "verified_at": "2026-11-11T00:20:20.239023+00:00",
       "mode": "AI review",
-      "_custom": true
+      "name": "CIT Trucks",
+      "notes": "Dealer item table. Include each charged physical part with positive extended amount and explicit positive integer invoiced Quantity. Exclude only the individual backordered/unshipped rows and coupons/discounts, keeping other billed merchandise for review. Item Backordered - Inter-Branch belongs only to its immediately preceding zero-dollar row, even if its printed Quantity is positive. A separate charged row for the same identifier remains included with its own quantity. Never add the backorder quantity to the charged quantity. A backorder or coupon does not reject the whole invoice. Read quantity from the invoice, never price or totals. Preserve exact identifiers and descriptions. All retained rows require human review before printing. Retain explicitly backordered physical parts in the separate backorders array, with exact identifier, description, original backordered quantity and short printed evidence. Display these records as Back order, never as printable merchandise. Coupons and discounts are not backorders.",
+      "verified_at": "2026-11-11T00:20:20.239023+00:00"
     },
     "vendor:Cintas": {
       "_custom": true,
@@ -410,14 +890,14 @@
       "notes": "Use Item Code. Cross References are not alternative barcode numbers; Site is not part of identifier."
     },
     "vendor:TransChicago Truck Group": {
-      "name": "TransChicago Truck Group",
+      "_custom": true,
       "aliases": [
         "TRANSCHICAGO TRUCK GROUP"
       ],
-      "notes": "For TransChicago Truck Group only: remove the leading 106D/ vendor prefix and a separate leading DDE token followed by spaces or tabs. Output the remaining manufacturer part number: DDE A4711800209 becomes A4711800209. Preserve leading zeros, all remaining digits and suffixes, ABP and other manufacturer identifiers. Preserve attached DDE characters (DDEA4711800209), embedded DDE and a lone DDE with no following part number. Never change descriptions or quantities. Other sellers retain their own rules. Review against the invoice before printing.",
-      "verified_at": "2026-11-18T01:05:56.136692+00:00",
       "mode": "AI review",
-      "_custom": true
+      "name": "TransChicago Truck Group",
+      "notes": "For TransChicago Truck Group only: remove the leading 106D/ vendor prefix and a separate leading DDE token followed by spaces or tabs. Output the remaining manufacturer part number: DDE A4711800209 becomes A4711800209. Preserve leading zeros, all remaining digits and suffixes, ABP and other manufacturer identifiers. Preserve attached DDE characters (DDEA4711800209), embedded DDE and a lone DDE with no following part number. Never change descriptions or quantities. Other sellers retain their own rules. Review against the invoice before printing.",
+      "verified_at": "2026-11-18T01:05:56.136692+00:00"
     },
     "vendor:TransMC Truck Service": {
       "_custom": true,
@@ -449,5 +929,5 @@
       "notes": "Use Item Code and quantity. Keep wrapped product descriptions together."
     }
   },
-  "updated_utc": "2026-11-24T01:27:26.855Z"
+  "updated_utc": "2026-12-17T22:34:40.393863+00:00"
 }
